@@ -1,0 +1,22 @@
+[package]
+name = "vortabase-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "vortabase"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+chrono.workspace = true
+clap.workspace = true
+rand.workspace = true
+tokio.workspace = true
+toml.workspace = true
+vortabase-auth = { path = "../vortabase-auth" }
+vortabase-core = { path = "../vortabase-core" }
+vortabase-server = { path = "../vortabase-server" }
+vortabase-store-sqlite = { path = "../vortabase-store-sqlite" }
